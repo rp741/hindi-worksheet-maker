@@ -1,0 +1,1137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Free Hindi Worksheet Maker for kids aged 3–7. Make printable Hindi varnamala worksheets, अ आ इ ई tracing sheets, English alphabet, numbers, shapes and custom name tracing sheets. No login — print on A4 or save as PDF.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<meta name="theme-color" content="#0f766e">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="Hindi worksheet maker, Hindi varnamala worksheet, tracing worksheets for kids, अ आ इ ई worksheet, Hindi tracing sheets, name tracing worksheet, printable worksheets">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hindi Worksheet Maker – Free Printable Tracing Worksheets for Kids">
+<meta property="og:description" content="Free Hindi varnamala, English alphabet, numbers, shapes and custom name tracing worksheets for kids aged 3–7. No login — print on A4 or save as PDF.">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="favicon.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Hindi Worksheet Maker – Free Printable Tracing Worksheets for Kids">
+<meta name="twitter:description" content="Make printable Hindi varnamala, alphabet, number, shape and name tracing sheets for kids aged 3–7. Free, no login, A4 PDF.">
+<title>Hindi Worksheet Maker – Free Printable Tracing Worksheets for Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Hindi Worksheet Maker","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Free printable Hindi varnamala, alphabet, number, shape and custom name tracing worksheets for kids aged 3 to 7."}
+</script>
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#edf3f1; --bg-2:#e2ede9; --surface:#ffffff; --surface-2:#f4f8f7;
+    --ink:#16233a; --muted:#5b6b7f; --line:#d7e2de;
+    --teal:#0f766e; --teal-dark:#0b5a54; --teal-soft:#dcf0ec;
+    --amber:#d97706; --amber-soft:#fef0d8; --coral:#e4572e;
+    --shadow:0 18px 45px rgba(18,52,48,.14), 0 3px 10px rgba(18,52,48,.08);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e171c; --bg-2:#122027; --surface:#17242c; --surface-2:#1c2c35;
+      --ink:#eef4f2; --muted:#a7b8c2; --line:#2a3d47;
+      --teal:#2dd4bf; --teal-dark:#5eead4; --teal-soft:#123b38;
+      --amber:#fbbf24; --amber-soft:#3a2c10; --coral:#fb8b5e;
+      --shadow:0 18px 45px rgba(0,0,0,.45), 0 3px 10px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Public Sans","Noto Sans Devanagari",system-ui,sans-serif;
+    line-height:1.55; padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  button,input,select{font:inherit}
+  button{cursor:pointer}
+  button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(560px 300px at 88% -60px, var(--teal-soft), transparent 70%),
+      radial-gradient(460px 260px at -80px 0, var(--amber-soft), transparent 70%),
+      var(--bg-2);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-in{padding:34px 0 30px;display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:center}
+  .eyebrow{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:.83rem;color:var(--teal-dark);
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+  .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+  h1{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:800;line-height:1.12;
+     font-size:clamp(1.9rem,4.4vw,3.05rem);margin:16px 0 12px;letter-spacing:-.01em}
+  h1 .hl{color:var(--teal)}
+  .hero p.lead{font-size:1.08rem;color:var(--muted);margin:0 0 18px;max-width:36rem}
+  .hero p.lead b{color:var(--ink)}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 20px;font-weight:600;font-size:.92rem}
+  .trust span{display:inline-flex;align-items:center;gap:7px}
+  .trust svg{width:18px;height:18px;stroke:var(--teal);flex:none}
+  .hero-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 20px;box-shadow:var(--shadow)}
+  .hero-card h2{font-family:"Baloo 2",sans-serif;font-size:1.05rem;margin:0 0 10px}
+  .hero-card ol{margin:0;padding-left:1.25rem;color:var(--muted);font-size:.95rem;display:grid;gap:6px}
+  .hero-card ol b{color:var(--ink)}
+  .hero-letters{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .hero-letters span{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:700;font-size:1.25rem;
+    width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--teal-soft);color:var(--teal-dark)}
+  .hero-letters span:nth-child(2n){background:var(--amber-soft);color:var(--amber)}
+
+  /* ---------- Tool layout ---------- */
+  .tool{display:grid;grid-template-columns:400px 1fr;gap:26px;padding:28px 0 10px;align-items:start}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .controls{display:grid;gap:22px}
+  .step h3{font-family:"Baloo 2",sans-serif;font-size:1.02rem;margin:0 0 4px;display:flex;align-items:center;gap:9px}
+  .step h3 .n{width:24px;height:24px;flex:none;border-radius:50%;background:var(--teal);color:#fff;
+    display:grid;place-items:center;font-size:.82rem;font-family:"Public Sans",sans-serif;font-weight:800}
+  @media (prefers-color-scheme:dark){.step h3 .n{color:#06231f}}
+  .step .hint{color:var(--muted);font-size:.88rem;margin:0 0 12px 33px}
+  .step .body{margin-left:33px}
+  @media (max-width:520px){.step .body,.step .hint{margin-left:0}}
+
+  .type-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .type-btn{text-align:left;background:var(--surface-2);border:2px solid var(--line);border-radius:14px;
+    padding:11px 12px;min-height:64px;color:var(--ink);transition:border-color .15s,background .15s}
+  .type-btn .glyph{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:700;font-size:1.12rem;display:block;line-height:1.25;color:var(--teal-dark)}
+  .type-btn .name{font-weight:700;font-size:.86rem;display:block;margin-top:2px}
+  .type-btn .sub{font-size:.75rem;color:var(--muted);display:block}
+  .type-btn[aria-pressed="true"]{border-color:var(--teal);background:var(--teal-soft)}
+  .type-btn:hover{border-color:var(--teal)}
+
+  .picker-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+  .mini-btn{background:var(--surface-2);border:1px solid var(--line);color:var(--ink);border-radius:999px;
+    padding:7px 14px;min-height:36px;font-weight:700;font-size:.85rem}
+  .mini-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+  .sel-count{font-size:.85rem;color:var(--muted);font-weight:600;margin-left:auto}
+  .chip-group-label{font-size:.8rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:12px 0 7px}
+  .chip-group-label:first-of-type{margin-top:2px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{min-width:44px;min-height:44px;padding:6px 10px;border-radius:12px;border:2px solid var(--line);
+    background:var(--surface-2);color:var(--muted);font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;
+    font-weight:700;font-size:1.08rem;line-height:1.2}
+  .chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  @media (prefers-color-scheme:dark){.chip[aria-pressed="true"]{color:#06231f}}
+  .chip:hover{border-color:var(--teal)}
+
+  .seg{display:flex;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
+  .seg button{flex:1;border:0;background:transparent;color:var(--muted);font-weight:700;font-size:.87rem;
+    border-radius:9px;padding:8px 6px;min-height:38px}
+  .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 5px rgba(0,0,0,.14)}
+  .seg-label{font-size:.86rem;font-weight:700;margin:0 0 7px}
+  .seg-wrap{margin-bottom:14px}
+  .seg-wrap:last-child{margin-bottom:0}
+
+  .slider-row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;margin-bottom:12px}
+  .slider-row label{font-weight:700;font-size:.9rem}
+  .slider-row output{font-weight:800;color:var(--teal-dark);background:var(--teal-soft);border-radius:8px;padding:2px 10px;font-size:.88rem}
+  .slider-row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--teal);height:36px;margin:0}
+
+  .toggle-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+  .toggle-row:first-of-type{border-top:0}
+  .toggle-row .t-label{font-weight:700;font-size:.92rem}
+  .toggle-row .t-sub{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+  .switch{width:52px;height:32px;flex:none;border-radius:999px;border:2px solid var(--line);background:var(--surface-2);position:relative;padding:0}
+  .switch::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:var(--muted);transition:left .18s,background .18s}
+  .switch[aria-checked="true"]{background:var(--teal);border-color:var(--teal)}
+  .switch[aria-checked="true"]::after{left:23px;background:#fff}
+
+  .field{margin-bottom:12px}
+  .field:last-child{margin-bottom:0}
+  .field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+  .field input[type=text]{width:100%;min-height:46px;border:2px solid var(--line);border-radius:12px;
+    background:var(--surface-2);color:var(--ink);padding:9px 13px;font-size:1rem}
+  .field input[type=text]:focus{border-color:var(--teal);outline:none}
+  .field .note{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+  .examples{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+  .examples button{background:var(--amber-soft);border:1px solid transparent;color:var(--ink);border-radius:999px;
+    padding:6px 14px;min-height:36px;font-weight:700;font-family:"Baloo 2","Noto Sans Devanagari",sans-serif}
+
+  /* ---------- Preview ---------- */
+  .preview-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+  .preview-head h2{font-family:"Baloo 2",sans-serif;font-size:1.25rem;margin:0}
+  .preview-meta{color:var(--muted);font-size:.9rem;font-weight:600}
+  .preview-actions{margin-left:auto;display:flex;gap:9px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:13px;border:2px solid var(--teal);
+    padding:11px 18px;min-height:48px;font-weight:800;font-size:.95rem;text-decoration:none}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn-primary{background:var(--teal);color:#fff}
+  @media (prefers-color-scheme:dark){.btn-primary{color:#06231f}}
+  .btn-primary:hover{background:var(--teal-dark)}
+  .btn-ghost{background:var(--surface);color:var(--teal-dark)}
+  .btn-ghost:hover{background:var(--teal-soft)}
+  .btn[disabled]{opacity:.45;cursor:not-allowed}
+  .pdf-tip{color:var(--muted);font-size:.87rem;margin:0 0 16px}
+  .pdf-tip b{color:var(--ink)}
+
+  .pages{display:grid;gap:26px;justify-items:center}
+  .sheet{
+    container-type:inline-size;
+    width:min(100%,720px);aspect-ratio:210/297;background:#fff;color:#16233a;
+    border-radius:6px;box-shadow:var(--shadow);padding:6.5cqw 7cqw 5cqw;
+    display:flex;flex-direction:column;position:relative;overflow:hidden;
+  }
+  .sheet::before{content:"";position:absolute;inset:0 0 auto;height:1.6cqw;
+    background:linear-gradient(90deg,#0f766e 0 55%,#f59e0b 55% 82%,#e4572e 82%)}
+  .sheet-head{text-align:center;margin-bottom:2.6cqw}
+  .sheet-title{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:800;
+    font-size:6.4cqw;line-height:1.15;margin:0;color:#0b3d39}
+  .sheet-sub{font-size:3cqw;color:#5b6b7f;margin:.6cqw 0 0;font-weight:600}
+  .sheet-meta{display:flex;gap:6cqw;font-size:3.2cqw;font-weight:700;color:#334155;margin-bottom:3cqw}
+  .sheet-meta .grow{flex:1.5}
+  .sheet-meta .line{border-bottom:.45cqw dotted #94a3b8;min-height:4.6cqw;display:flex;align-items:flex-end;padding-bottom:.4cqw}
+  .sheet-meta .filled{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-size:4cqw;color:#0f766e}
+  .rows{flex:1;display:flex;flex-direction:column}
+  .trow{flex:1;position:relative;display:flex;align-items:center;gap:1.5cqw;padding:0 1cqw}
+  .trow .guides{position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none}
+  .trow .guides i{position:absolute;left:0;right:0;display:block}
+  .trow .guides .g-top{top:13%;border-top:.42cqw solid #9fc0dd}
+  .trow .guides .g-mid{top:50%;border-top:.32cqw dashed #f3c969}
+  .trow .guides .g-base{top:86%;border-top:.42cqw solid #a8bdd2}
+  .cell{flex:1;display:grid;place-items:center;position:relative;z-index:1;height:100%}
+  .cell.example{flex:1.08}
+  .cell .solid{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:700;color:#12263f;line-height:1;
+    background:#e6f4f1;border:.4cqw solid #bfe3dc;border-radius:2.4cqw;width:100%;height:82%;
+    display:grid;place-items:center;padding:0 1cqw;text-align:center}
+  .cell .shape-label{position:absolute;bottom:1%;font-size:2.5cqw;font-weight:700;color:#64748b}
+  .trace-svg{height:88%;max-width:100%;overflow:visible}
+  .trace-svg text{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:600}
+  .sheet-foot{display:flex;justify-content:space-between;font-size:2.5cqw;color:#94a3b8;font-weight:600;margin-top:2.4cqw}
+  .sheet-empty{flex:1;display:grid;place-items:center;text-align:center;color:#64748b;font-size:3.6cqw;font-weight:600;padding:8cqw}
+
+  .mobile-bar{display:none}
+
+  /* ---------- SEO / content ---------- */
+  .section{padding:44px 0 8px}
+  .section h2{font-family:"Baloo 2",sans-serif;font-size:clamp(1.45rem,3vw,2rem);margin:0 0 8px;line-height:1.2}
+  .section .intro{color:var(--muted);max-width:46rem;margin:0 0 22px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column}
+  .card .glyph{font-family:"Baloo 2","Noto Sans Devanagari",sans-serif;font-weight:700;font-size:1.5rem;color:var(--teal-dark)}
+  .card h3{font-family:"Baloo 2",sans-serif;margin:8px 0 6px;font-size:1.12rem}
+  .card p{color:var(--muted);font-size:.93rem;margin:0 0 16px;flex:1}
+  .card button{align-self:flex-start;background:var(--teal-soft);border:0;color:var(--teal-dark);
+    font-weight:800;border-radius:11px;padding:10px 16px;min-height:44px}
+  .card button:hover{background:var(--teal);color:#fff}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step-card{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .step-card .num{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.7rem;color:var(--amber)}
+  .step-card h3{margin:6px 0;font-family:"Baloo 2",sans-serif}
+  .step-card p{color:var(--muted);margin:0;font-size:.94rem}
+  .faq{display:grid;gap:10px;max-width:52rem}
+  .faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+  .faq summary{font-weight:700;cursor:pointer;padding:13px 0;min-height:44px;display:flex;align-items:center}
+  .faq details p{color:var(--muted);margin:0 0 16px}
+  footer{margin-top:52px;border-top:1px solid var(--line);background:var(--bg-2)}
+  footer .wrap{padding:26px 20px 34px;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+  footer b{color:var(--ink);font-family:"Baloo 2","Noto Sans Devanagari",sans-serif}
+
+  @media (max-width:980px){
+    .tool{grid-template-columns:1fr}
+    .controls{position:static;max-height:none;overflow:visible}
+    .hero-in{grid-template-columns:1fr}
+    .cards,.steps{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 14px}
+    .cards,.steps{grid-template-columns:1fr}
+    .preview-actions{display:none}
+    .mobile-bar{
+      display:flex;gap:10px;position:sticky;bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+      z-index:20;margin-top:16px;background:var(--surface);border:1px solid var(--line);
+      border-radius:16px;padding:10px;box-shadow:var(--shadow);
+    }
+    .mobile-bar .btn{flex:1;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* ---------- Print: only the worksheet, A4 ---------- */
+  @page{size:A4;margin:0}
+  @media print{
+    body{background:#fff;padding:0}
+    .hero,.controls,.preview-head,.pdf-tip,.mobile-bar,.section,footer{display:none!important}
+    .wrap{max-width:none;padding:0}
+    .tool{display:block;padding:0}
+    .pages{display:block}
+    .sheet{width:210mm;height:296mm;aspect-ratio:auto;border-radius:0;box-shadow:none;
+      page-break-after:always;break-after:page;margin:0;
+      -webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .sheet:last-child{page-break-after:auto;break-after:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Free tool for parents &amp; teachers · Ages 3–7</span>
+      <h1>Hindi Worksheet Maker – <span class="hl">Free Printable Tracing Worksheets</span></h1>
+      <p class="lead">Make your own <b>Hindi varnamala worksheet</b>, अ आ इ ई tracing sheet, English alphabet,
+        numbers, shapes — or a sheet with your <b>child's own name</b> to trace. Pick the letters,
+        see the page exactly as it will print, and print it at home.</p>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>100% free</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No login, no sign-up</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Prints on A4</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No ads on the sheet</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h2>How it works</h2>
+      <ol>
+        <li><b>Choose</b> a worksheet — varnamala, alphabet, numbers, shapes or a name.</li>
+        <li><b>Pick</b> the letters your child is learning this week.</li>
+        <li><b>Print</b> the dotted tracing sheet, or save it as a PDF.</li>
+      </ol>
+      <div class="hero-letters" aria-hidden="true"><span>अ</span><span>आ</span><span>इ</span><span>ई</span><span>क</span><span>ख</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="tool" id="tool">
+
+    <!-- Controls -->
+    <section class="panel controls" aria-label="Worksheet options">
+      <div class="step">
+        <h3><span class="n">1</span>Choose worksheet type</h3>
+        <p class="hint">What should your child practise today?</p>
+        <div class="body"><div class="type-grid" id="typeGrid"></div></div>
+      </div>
+
+      <div class="step">
+        <h3><span class="n">2</span><span id="pickerTitle">Pick letters</span></h3>
+        <p class="hint" id="pickerHint">Tap to select. Fewer letters per page is better for little hands.</p>
+        <div class="body" id="picker"></div>
+      </div>
+
+      <div class="step">
+        <h3><span class="n">3</span>Tracing style</h3>
+        <p class="hint">Big, clear letters with notebook guide lines.</p>
+        <div class="body">
+          <div class="seg-wrap">
+            <p class="seg-label">Letter style</p>
+            <div class="seg" id="styleSeg" role="group" aria-label="Letter style">
+              <button type="button" data-style="dotted" aria-pressed="true">Dotted</button>
+              <button type="button" data-style="outline" aria-pressed="false">Outline</button>
+              <button type="button" data-style="light" aria-pressed="false">Light grey</button>
+            </div>
+          </div>
+          <div class="slider-row">
+            <label for="rowsRange">Rows per page</label>
+            <output id="rowsOut" for="rowsRange">6 rows</output>
+            <input type="range" id="rowsRange" min="3" max="8" step="1" value="6">
+          </div>
+          <div class="slider-row">
+            <label for="copiesRange">Tracing copies in each row</label>
+            <output id="copiesOut" for="copiesRange">4</output>
+            <input type="range" id="copiesRange" min="2" max="6" step="1" value="4">
+          </div>
+          <div class="toggle-row">
+            <span class="t-label">Guide lines<span class="t-sub">Top, middle and baseline, like a notebook</span></span>
+            <button type="button" class="switch" id="guidesToggle" role="switch" aria-checked="true" aria-label="Guide lines"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <h3><span class="n">4</span>Personalise the page</h3>
+        <p class="hint">Printed at the top of every sheet.</p>
+        <div class="body">
+          <div class="field">
+            <label for="titleInput">Worksheet title</label>
+            <input type="text" id="titleInput" maxlength="60" value="Hindi Varnamala Tracing">
+          </div>
+          <div class="field">
+            <label for="nameInput">Child's name <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+            <input type="text" id="nameInput" maxlength="30" placeholder="e.g. Aarav — or leave blank to write by hand">
+          </div>
+          <div class="toggle-row">
+            <span class="t-label">Name line</span>
+            <button type="button" class="switch" id="nameToggle" role="switch" aria-checked="true" aria-label="Name line"></button>
+          </div>
+          <div class="toggle-row">
+            <span class="t-label">Date line</span>
+            <button type="button" class="switch" id="dateToggle" role="switch" aria-checked="true" aria-label="Date line"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preview -->
+    <section aria-label="Worksheet preview">
+      <div class="preview-head">
+        <h2>Preview</h2>
+        <span class="preview-meta" id="previewMeta">A4 · 1 page</span>
+        <div class="preview-actions">
+          <button type="button" class="btn btn-ghost" id="pngBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            Download PNG
+          </button>
+          <button type="button" class="btn btn-primary" id="pdfBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Download PDF (A4)
+          </button>
+        </div>
+      </div>
+      <p class="pdf-tip">This is the exact A4 page that will print. Tap <b>Download PDF</b>, open the file and print it —
+        or send the <b>PNG</b> on WhatsApp to a print shop or another parent.</p>
+      <div class="pages" id="pages"></div>
+      <div class="mobile-bar">
+        <button type="button" class="btn btn-ghost" id="pngBtnMobile">Download PNG</button>
+        <button type="button" class="btn btn-primary" id="pdfBtnMobile">Download PDF</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Worksheet types / SEO -->
+  <section class="section" id="types">
+    <h2>Free tracing worksheets for every stage</h2>
+    <p class="intro">One tool for the whole early-learning year — from the first अ आ इ ई worksheet in nursery
+      to number and shape practice in UKG and Class 1. Every sheet is made fresh for your child, so you print
+      only the letters being taught this week, not a 40-page pack.</p>
+    <div class="cards">
+      <article class="card">
+        <span class="glyph">अ आ इ ई</span>
+        <h3>Hindi Varnamala Worksheet</h3>
+        <p>The full Hindi varnamala — all swar (अ से अः) and vyanjan (क से ज्ञ) — as big dotted letters to trace.
+          Choose 4–6 akshar at a time for a gentle अ आ इ ई worksheet, or select all for a complete varnamala tracing pack.</p>
+        <button type="button" data-goto="varnamala">Make varnamala sheet</button>
+      </article>
+      <article class="card">
+        <span class="glyph">Aa Bb Cc</span>
+        <h3>English Alphabet Tracing</h3>
+        <p>A to Z tracing worksheets in capital letters, small letters, or both together (Aa). The solid example
+          letter at the start of each row shows children exactly what to copy.</p>
+        <button type="button" data-goto="english">Make alphabet sheet</button>
+      </article>
+      <article class="card">
+        <span class="glyph">1 2 3 · १ २ ३</span>
+        <h3>Numbers 1–20 &amp; Hindi Numbers</h3>
+        <p>Number tracing sheets from 1 to 20, and Hindi ank १ से २० for Hindi-medium practice.
+          Guide lines keep digits sitting neatly on the baseline from the very first try.</p>
+        <button type="button" data-goto="numbers">Make number sheet</button>
+      </article>
+      <article class="card">
+        <span class="glyph">○ △ □ ☆</span>
+        <h3>Shapes Tracing for Toddlers</h3>
+        <p>Circle, triangle, square, star, heart and more — dotted shapes to trace and colour, with the shape's
+          name in English and Hindi. Perfect first pencil practice for ages 3–4.</p>
+        <button type="button" data-goto="shapes">Make shapes sheet</button>
+      </article>
+      <article class="card">
+        <span class="glyph">Aarav · राम</span>
+        <h3>Custom Name Tracing Sheet</h3>
+        <p>Type your child's name — in English or Hindi — and get a personalised name tracing worksheet.
+          Children love practising their own name, and it is the first word most of them learn to write.</p>
+        <button type="button" data-goto="custom">Make name sheet</button>
+      </article>
+      <article class="card">
+        <span class="glyph">क ख ग घ</span>
+        <h3>Made for Home &amp; Classroom</h3>
+        <p>Teachers can print one sheet per lesson for the whole class; parents can make a fresh sheet every
+          evening in under a minute. Free for home and classroom use — no login, no watermark across the page.</p>
+        <button type="button" data-goto="varnamala">Start making</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How to use a tracing sheet well</h2>
+    <p class="intro">Five quiet minutes a day works better than one long sitting. A few habits that help:</p>
+    <div class="steps">
+      <div class="step-card"><span class="num">1</span><h3>Say it aloud</h3>
+        <p>As your child traces अ, say “अ — anar” together. Linking the sound, the shape and the hand movement is how letters stick.</p></div>
+      <div class="step-card"><span class="num">2</span><h3>Few letters, often</h3>
+        <p>Pick 4–6 letters per page and repeat the same sheet for 3–4 days. Move on only when the hand moves without thinking.</p></div>
+      <div class="step-card"><span class="num">3</span><h3>Thick pencil, good grip</h3>
+        <p>A thick triangular pencil or crayon is easier for small fingers. Praise effort, not neatness — wobbly lines are progress.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Is the Hindi Worksheet Maker really free?</summary>
+        <p>Yes. Every worksheet type — Hindi varnamala, English alphabet, numbers, Hindi numbers, shapes and custom
+          name sheets — is free to make and print, with no login and no limit on how many sheets you create.</p>
+      </details>
+      <details>
+        <summary>How do I save the worksheet as a PDF?</summary>
+        <p>Tap “Download PDF” and the worksheet downloads as an A4 PDF, ready to print at home or at a print shop.
+          You can also download a PNG image and share it on WhatsApp.</p>
+      </details>
+      <details>
+        <summary>Can I make a tracing sheet with my child's name in Hindi?</summary>
+        <p>Yes. Choose “Custom Text”, type the name in Hindi (for example राम or आरव) or English (Aarav), and the
+          tool builds a dotted name-tracing sheet. You can trace the whole name on every row, or go letter by letter.</p>
+      </details>
+      <details>
+        <summary>What age are these worksheets for?</summary>
+        <p>Shapes and the first swar suit ages 3–4. Varnamala, alphabet and numbers suit ages 4–6 (nursery to UKG),
+          and custom words or names work well up to Class 1–2. Use fewer rows per page for younger children so the
+          letters stay big.</p>
+      </details>
+      <details>
+        <summary>Can teachers use these sheets in class?</summary>
+        <p>Yes — print as many copies as your class needs. Select only the letters from this week's lesson, add the
+          class or lesson name as the title, and every child gets the same neat sheet.</p>
+      </details>
+      <details>
+        <summary>Which letters should I start with?</summary>
+        <p>For Hindi, most schools start with swar — अ आ इ ई उ ऊ — then move to vyanjan in groups (क ख ग घ ङ…).
+          Four to six new letters a week, traced a little every day, is a comfortable pace for most children.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Hindi Worksheet Maker</b> · Free printable tracing worksheets for kids aged 3–7</span>
+    <span>Hindi varnamala · English alphabet · Numbers · Shapes · Name tracing</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var SWAR = ["अ","आ","इ","ई","उ","ऊ","ऋ","ए","ऐ","ओ","औ","अं","अः"];
+  var VYANJAN = ["क","ख","ग","घ","ङ","च","छ","ज","झ","ञ","ट","ठ","ड","ढ","ण","त","थ","द","ध","न","प","फ","ब","भ","म","य","र","ल","व","श","ष","स","ह","क्ष","त्र","ज्ञ"];
+  var ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+  var NUMBERS = []; for (var i=1;i<=20;i++) NUMBERS.push(String(i));
+  var HINDI_NUMBERS = ["१","२","३","४","५","६","७","८","९","१०","११","१२","१३","१४","१५","१६","१७","१८","१९","२०"];
+  var SHAPES = [
+    {id:"circle",label:"Circle",hindi:"गोला"},
+    {id:"square",label:"Square",hindi:"वर्ग"},
+    {id:"triangle",label:"Triangle",hindi:"त्रिभुज"},
+    {id:"rectangle",label:"Rectangle",hindi:"आयत"},
+    {id:"star",label:"Star",hindi:"तारा"},
+    {id:"heart",label:"Heart",hindi:"दिल"},
+    {id:"oval",label:"Oval",hindi:"अंडाकार"},
+    {id:"diamond",label:"Diamond",hindi:"हीरा"}
+  ];
+
+  var TYPES = {
+    varnamala:{glyph:"अ आ इ ई",name:"Hindi Varnamala",sub:"Swar + vyanjan",
+      title:"Hindi Varnamala Tracing",subtitle:"Trace each letter slowly. Say its sound aloud!",
+      pickerTitle:"Pick letters",pickerHint:"Tap to select. Fewer letters per page is better for little hands.",
+      groups:[{label:"Swar · स्वर",items:SWAR},{label:"Vyanjan · व्यंजन",items:VYANJAN}]},
+    english:{glyph:"Aa Bb Cc",name:"English Alphabet",sub:"A to Z",
+      title:"English Alphabet Tracing",subtitle:"Trace each letter slowly. Say its sound aloud!",
+      pickerTitle:"Pick letters",pickerHint:"Tap to select the letters for this sheet.",
+      groups:[{label:"Letters A–Z",items:ALPHABET}]},
+    numbers:{glyph:"1 2 3 4",name:"Numbers 1–20",sub:"Counting practice",
+      title:"Number Tracing 1–20",subtitle:"Trace each number. Count aloud as you write!",
+      pickerTitle:"Pick numbers",pickerHint:"Tap to select the numbers for this sheet.",
+      groups:[{label:"Numbers 1–20",items:NUMBERS}]},
+    hindiNumbers:{glyph:"१ २ ३ ४",name:"Hindi Numbers",sub:"१ से २०",
+      title:"Hindi Number Tracing · १–२०",subtitle:"हर अंक को धीरे-धीरे लिखो। गिनती बोलते जाओ!",
+      pickerTitle:"Pick numbers",pickerHint:"Tap to select the Hindi numbers (ank) for this sheet.",
+      groups:[{label:"Hindi ank · हिंदी अंक",items:HINDI_NUMBERS}]},
+    shapes:{glyph:"○ △ □ ☆",name:"Shapes",sub:"Trace & colour",
+      title:"Shapes Tracing",subtitle:"Trace the shape, then colour it in!",
+      pickerTitle:"Pick shapes",pickerHint:"Tap to select the shapes for this sheet.",
+      groups:[{label:"Shapes · आकृतियाँ",items:SHAPES.map(function(s){return s.id;})}]},
+    custom:{glyph:"Aarav · राम",name:"Custom Text",sub:"Child's name / word",
+      title:"Trace Your Name",subtitle:"Trace your name slowly, letter by letter!",
+      pickerTitle:"Type a name or word",pickerHint:"English or Hindi — your child's name works best.",
+      groups:[]}
+  };
+  var TYPE_ORDER = ["varnamala","english","numbers","hindiNumbers","shapes","custom"];
+
+  function firstItems(type){
+    if(type==="shapes") return SHAPES.slice(0,6).map(function(s){return s.id;});
+    var g=TYPES[type].groups[0];
+    return g ? g.items.slice(0,6) : [];
+  }
+  var selections = {};
+  TYPE_ORDER.forEach(function(t){ selections[t] = new Set(firstItems(t)); });
+
+  var state = {
+    type:"varnamala", style:"dotted", rows:6, copies:4,
+    guides:true, showName:true, showDate:true,
+    title:TYPES.varnamala.title, titleDirty:false, childName:"",
+    caseMode:"both", customText:"Aarav", customMode:"word"
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var typeGrid=$("typeGrid"), picker=$("picker"), pagesEl=$("pages");
+
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+
+  function graphemes(text){
+    text = (text||"").trim();
+    if(!text) return [];
+    if(window.Intl && Intl.Segmenter){
+      var seg = new Intl.Segmenter("hi",{granularity:"grapheme"});
+      return Array.from(seg.segment(text),function(p){return p.segment;}).filter(function(g){return g.trim();});
+    }
+    return text.split("").filter(function(g){return g.trim();});
+  }
+
+  /* What text a row shows for an item */
+  function itemText(item){
+    if(state.type==="english"){
+      if(state.caseMode==="upper") return item;
+      if(state.caseMode==="lower") return item.toLowerCase();
+      return item + item.toLowerCase();
+    }
+    return item;
+  }
+  function shapeById(id){ return SHAPES.filter(function(s){return s.id===id;})[0]; }
+
+  /* Rows -> pages. Each row: {text} or {shape} */
+  function getPages(){
+    var rowsData = [];
+    if(state.type==="custom"){
+      var text = state.customText.trim();
+      if(!text) return [];
+      if(state.customMode==="word"){
+        for(var r=0;r<state.rows;r++) rowsData.push({text:text,word:true});
+        return [rowsData];
+      }
+      var seen={}, letters=[];
+      graphemes(text).forEach(function(g){ if(!seen[g]){seen[g]=1;letters.push(g);} });
+      rowsData = letters.map(function(g){return {text:g};});
+    } else if(state.type==="shapes"){
+      var order = SHAPES.map(function(s){return s.id;}).filter(function(id){return selections.shapes.has(id);});
+      rowsData = order.map(function(id){return {shape:id};});
+    } else {
+      var all=[];
+      TYPES[state.type].groups.forEach(function(g){ all=all.concat(g.items); });
+      rowsData = all.filter(function(it){return selections[state.type].has(it);})
+                    .map(function(it){return {text:itemText(it)};});
+    }
+    if(!rowsData.length) return [];
+    var pages=[];
+    for(var p=0;p<rowsData.length;p+=state.rows) pages.push(rowsData.slice(p,p+state.rows));
+    return pages;
+  }
+
+  function copiesFor(row){
+    if(row.word){
+      var len = graphemes(row.text).length;
+      var fit = len<=2?4 : len<=4?3 : len<=7?2 : 1;
+      return Math.min(state.copies, fit);
+    }
+    return state.copies;
+  }
+  function fontCqw(row){
+    var base = {3:12.5,4:11.5,5:10.5,6:9.6,7:8.7,8:7.9}[state.rows] || 9.6;
+    var len = row.shape ? 1 : graphemes(row.text).length;
+    if(len===2) base*=0.8;
+    else if(len===3) base*=0.74;
+    else if(len===4) base*=0.66;
+    else if(len>4) base*=Math.max(0.4, 3.1/len);
+    return base;
+  }
+
+  /* ---------- SVG tracing glyphs ---------- */
+  function traceTextSVG(text, fontSizeCqw){
+    var len = Math.max(1, graphemes(text).length);
+    var w = len===1 ? 100 : Math.round(58*len + 34);
+    var fs = len===1 ? 80 : len===2 ? 78 : 76;
+    var style = state.style;
+    var fill, stroke, dash;
+    if(style==="light"){ fill="#dde3ec"; stroke="none"; dash=""; }
+    else if(style==="outline"){ fill="none"; stroke="#8a94a6"; dash=""; }
+    else { fill="none"; stroke="#66738a"; dash=' stroke-dasharray="0.1 4.6" stroke-linecap="round"'; }
+    return '<svg class="trace-svg" viewBox="0 0 '+w+' 100" style="width:auto" aria-hidden="true">' +
+      '<text x="'+(w/2)+'" y="53" text-anchor="middle" dominant-baseline="middle" ' +
+      'font-size="'+fs+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(style==="dotted"?(len>=3?4.4:len===2?3.2:2.6):1.9)+'"'+dash+'>' +
+      esc(text)+'</text></svg>';
+  }
+  function shapePath(id){
+    switch(id){
+      case "circle": return '<circle cx="50" cy="50" r="36"/>';
+      case "oval": return '<ellipse cx="50" cy="50" rx="42" ry="30"/>';
+      case "square": return '<rect x="16" y="16" width="68" height="68" rx="4"/>';
+      case "rectangle": return '<rect x="8" y="26" width="84" height="48" rx="4"/>';
+      case "triangle": return '<path d="M50 14 L88 84 L12 84 Z"/>';
+      case "diamond": return '<path d="M50 10 L86 50 L50 90 L14 50 Z"/>';
+      case "star": return '<path d="M50 8 L62 38 L94 39 L69 59 L78 90 L50 72 L22 90 L31 59 L6 39 L38 38 Z"/>';
+      case "heart": return '<path d="M50 86 C20 62 12 44 12 31 C12 18 22 10 33 10 C42 10 48 15 50 21 C52 15 58 10 67 10 C78 10 88 18 88 31 C88 44 80 62 50 86 Z"/>';
+    }
+    return "";
+  }
+  function shapeSVG(id, solid){
+    var attrs;
+    if(solid) attrs='fill="#f59e0b" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round"';
+    else if(state.style==="light") attrs='fill="#dde3ec" stroke="none"';
+    else if(state.style==="outline") attrs='fill="none" stroke="#8a94a6" stroke-width="2" stroke-linejoin="round"';
+    else attrs='fill="none" stroke="#7d8aa0" stroke-width="3" stroke-dasharray="0.1 6" stroke-linecap="round" stroke-linejoin="round"';
+    return '<svg class="trace-svg" viewBox="0 0 100 100" aria-hidden="true"><g '+attrs+'>'+shapePath(id)+'</g></svg>';
+  }
+
+  /* ---------- Preview ---------- */
+  function rowHTML(row){
+    var copies = copiesFor(row), cells = "";
+    var fs = fontCqw(row);
+    if(row.shape){
+      var sh = shapeById(row.shape);
+      cells += '<div class="cell example">'+shapeSVG(row.shape,true)+
+               '<span class="shape-label">'+esc(sh.label)+' · '+esc(sh.hindi)+'</span></div>';
+      for(var i=0;i<copies;i++) cells += '<div class="cell">'+shapeSVG(row.shape,false)+'</div>';
+    } else {
+      cells += '<div class="cell example"><span class="solid" style="font-size:'+fs+'cqw">'+esc(row.text)+'</span></div>';
+      for(var j=0;j<copies;j++) cells += '<div class="cell">'+traceTextSVG(row.text,fs)+'</div>';
+    }
+    var guides = state.guides
+      ? '<span class="guides"><i class="g-top"></i><i class="g-mid"></i><i class="g-base"></i></span>' : "";
+    return '<div class="trow">'+guides+cells+'</div>';
+  }
+
+  function sheetHTML(rowsData, pageNo, totalPages){
+    var t = TYPES[state.type];
+    var meta = "";
+    if(state.showName || state.showDate){
+      meta = '<div class="sheet-meta">';
+      if(state.showName){
+        meta += '<span class="grow"><span class="line">Name:&nbsp;'+
+          (state.childName.trim() ? '<span class="filled">'+esc(state.childName.trim())+'</span>' : '')+
+          '</span></span>';
+      }
+      if(state.showDate) meta += '<span style="flex:1"><span class="line">Date:&nbsp;</span></span>';
+      meta += '</div>';
+    }
+    var body;
+    if(!rowsData.length){
+      body = '<div class="sheet-empty">Select at least one '+
+        (state.type==="custom" ? "name or word" : "letter")+' on the left,<br>and your worksheet will appear here.</div>';
+    } else {
+      body = '<div class="rows">'+rowsData.map(rowHTML).join("")+'</div>';
+    }
+    return '<div class="sheet">' +
+      '<div class="sheet-head"><p class="sheet-title">'+esc(state.title||t.title)+'</p>'+
+      '<p class="sheet-sub">'+esc(t.subtitle)+'</p></div>' + meta + body +
+      '<div class="sheet-foot"><span>Hindi Worksheet Maker · Free printable</span>'+
+      '<span>'+(totalPages>1 ? "Page "+pageNo+" of "+totalPages : "Well done! ★")+'</span></div></div>';
+  }
+
+  function renderPreview(){
+    var pages = getPages();
+    if(!pages.length){
+      pagesEl.innerHTML = sheetHTML([],1,1);
+      $("previewMeta").textContent = "A4 · select items to begin";
+    } else {
+      pagesEl.innerHTML = pages.map(function(p,i){ return sheetHTML(p,i+1,pages.length); }).join("");
+      var totalRows = pages.reduce(function(a,p){return a+p.length;},0);
+      $("previewMeta").textContent = "A4 · "+pages.length+(pages.length===1?" page":" pages")+" · "+totalRows+" rows";
+    }
+    var empty = !pages.length;
+    ["pdfBtn","pngBtn","pdfBtnMobile","pngBtnMobile"].forEach(function(id){
+      var b=$(id); if(b) b.disabled = empty;
+    });
+  }
+
+  /* ---------- Type picker ---------- */
+  function renderTypes(){
+    typeGrid.innerHTML = TYPE_ORDER.map(function(key){
+      var t=TYPES[key];
+      return '<button type="button" class="type-btn" data-type="'+key+'" aria-pressed="'+(state.type===key)+'">' +
+        '<span class="glyph">'+esc(t.glyph)+'</span><span class="name">'+esc(t.name)+'</span>' +
+        '<span class="sub">'+esc(t.sub)+'</span></button>';
+    }).join("");
+  }
+
+  function renderPicker(){
+    var t=TYPES[state.type];
+    $("pickerTitle").textContent = t.pickerTitle;
+    $("pickerHint").textContent = t.pickerHint;
+
+    if(state.type==="custom"){
+      picker.innerHTML =
+        '<div class="field"><label for="customInput">Name or word to trace</label>' +
+        '<input type="text" id="customInput" maxlength="24" value="'+esc(state.customText)+'" ' +
+        'placeholder="Type a name — Aarav, Priya, राम…">' +
+        '<div class="examples" id="customExamples">' +
+          ["Aarav","Priya","राम","आरव","अक्षर","Mummy"].map(function(w){
+            return '<button type="button" data-word="'+esc(w)+'">'+esc(w)+'</button>';
+          }).join("") +
+        '</div></div>' +
+        '<div class="seg-wrap" style="margin-top:14px"><p class="seg-label">Tracing style</p>' +
+        '<div class="seg" id="customModeSeg" role="group" aria-label="Custom tracing style">' +
+          '<button type="button" data-mode="word" aria-pressed="'+(state.customMode==="word")+'">Whole name, every row</button>' +
+          '<button type="button" data-mode="letters" aria-pressed="'+(state.customMode==="letters")+'">Letter by letter</button>' +
+        '</div></div>';
+      var input=$("customInput");
+      input.addEventListener("input",function(){ state.customText=input.value; renderPreview(); });
+      $("customExamples").addEventListener("click",function(e){
+        var b=e.target.closest("[data-word]"); if(!b) return;
+        state.customText=b.getAttribute("data-word"); input.value=state.customText; renderPreview();
+      });
+      $("customModeSeg").addEventListener("click",function(e){
+        var b=e.target.closest("[data-mode]"); if(!b) return;
+        state.customMode=b.getAttribute("data-mode"); renderPicker(); renderPreview();
+      });
+      return;
+    }
+
+    var sel = selections[state.type];
+    var html = "";
+    if(state.type==="english"){
+      html += '<div class="seg-wrap"><p class="seg-label">Capital, small, or both?</p>' +
+        '<div class="seg" id="caseSeg" role="group" aria-label="Letter case">' +
+        '<button type="button" data-case="both" aria-pressed="'+(state.caseMode==="both")+'">Aa Both</button>' +
+        '<button type="button" data-case="upper" aria-pressed="'+(state.caseMode==="upper")+'">A Capital</button>' +
+        '<button type="button" data-case="lower" aria-pressed="'+(state.caseMode==="lower")+'">a Small</button>' +
+        '</div></div>';
+    }
+    html += '<div class="picker-tools">' +
+      '<button type="button" class="mini-btn" data-act="all">Select all</button>' +
+      '<button type="button" class="mini-btn" data-act="first6">First 6</button>' +
+      '<button type="button" class="mini-btn" data-act="clear">Clear</button>' +
+      '<span class="sel-count" id="selCount"></span></div>';
+
+    t.groups.forEach(function(g){
+      html += '<p class="chip-group-label">'+esc(g.label)+'</p><div class="chips">';
+      g.items.forEach(function(item){
+        var label = state.type==="shapes" ? shapeById(item).label : item;
+        html += '<button type="button" class="chip" data-item="'+esc(item)+'" aria-pressed="'+sel.has(item)+'" ' +
+          (state.type==="shapes" ? 'style="font-size:.92rem;font-family:inherit"' : '')+'>'+esc(label)+'</button>';
+      });
+      html += '</div>';
+    });
+    picker.innerHTML = html;
+    updateSelCount();
+
+    var caseSeg=$("caseSeg");
+    if(caseSeg) caseSeg.addEventListener("click",function(e){
+      var b=e.target.closest("[data-case]"); if(!b) return;
+      state.caseMode=b.getAttribute("data-case"); renderPicker(); renderPreview();
+    });
+  }
+
+  function updateSelCount(){
+    var el=$("selCount"); if(!el) return;
+    var n=selections[state.type].size;
+    var pages=Math.max(0,Math.ceil(n/state.rows));
+    el.textContent = n+" selected"+(n?" · "+pages+(pages===1?" page":" pages"):"");
+  }
+
+  function setType(type, scroll){
+    state.type=type;
+    if(!state.titleDirty){
+      state.title=TYPES[type].title;
+      $("titleInput").value=state.title;
+    }
+    renderTypes(); renderPicker(); renderPreview();
+    if(scroll) $("tool").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+
+  typeGrid.addEventListener("click",function(e){
+    var b=e.target.closest("[data-type]"); if(b) setType(b.getAttribute("data-type"),false);
+  });
+
+  picker.addEventListener("click",function(e){
+    if(state.type==="custom") return;
+    var act=e.target.closest("[data-act]");
+    if(act){
+      var a=act.getAttribute("data-act"), sel=selections[state.type];
+      if(a==="all"){ TYPES[state.type].groups.forEach(function(g){g.items.forEach(function(i){sel.add(i);});}); }
+      else if(a==="clear"){ sel.clear(); }
+      else if(a==="first6"){ sel.clear(); firstItems(state.type).forEach(function(i){sel.add(i);}); }
+      renderPicker(); renderPreview(); return;
+    }
+    var chip=e.target.closest(".chip");
+    if(chip){
+      var item=chip.getAttribute("data-item"), s=selections[state.type];
+      if(s.has(item)) s.delete(item); else s.add(item);
+      chip.setAttribute("aria-pressed", s.has(item));
+      updateSelCount(); renderPreview();
+    }
+  });
+
+  document.querySelectorAll("[data-goto]").forEach(function(btn){
+    btn.addEventListener("click",function(){ setType(btn.getAttribute("data-goto"),true); });
+  });
+
+  /* ---------- Style & personalise controls ---------- */
+  $("styleSeg").addEventListener("click",function(e){
+    var b=e.target.closest("[data-style]"); if(!b) return;
+    state.style=b.getAttribute("data-style");
+    this.querySelectorAll("button").forEach(function(x){
+      x.setAttribute("aria-pressed", x===b);
+    });
+    renderPreview();
+  });
+  $("rowsRange").addEventListener("input",function(){
+    state.rows=+this.value;
+    $("rowsOut").textContent=state.rows+" rows";
+    updateSelCount(); renderPreview();
+  });
+  $("copiesRange").addEventListener("input",function(){
+    state.copies=+this.value;
+    $("copiesOut").textContent=state.copies;
+    renderPreview();
+  });
+  function bindToggle(id,key){
+    $(id).addEventListener("click",function(){
+      state[key]=!state[key];
+      this.setAttribute("aria-checked",state[key]);
+      renderPreview();
+    });
+  }
+  bindToggle("guidesToggle","guides");
+  bindToggle("nameToggle","showName");
+  bindToggle("dateToggle","showDate");
+
+  $("titleInput").addEventListener("input",function(){
+    state.title=this.value; state.titleDirty=true; renderPreview();
+  });
+  $("nameInput").addEventListener("input",function(){
+    state.childName=this.value; renderPreview();
+  });
+
+  /* ---------- PDF & PNG download ---------- */
+  $("pdfBtn").addEventListener("click",downloadPDF);
+  $("pdfBtnMobile").addEventListener("click",downloadPDF);
+  $("pngBtn").addEventListener("click",downloadPNG);
+  $("pngBtnMobile").addEventListener("click",downloadPNG);
+
+  function drawShapeCanvas(ctx,id,cx,cy,r){
+    ctx.beginPath();
+    if(id==="circle"){ ctx.arc(cx,cy,r*0.82,0,Math.PI*2); }
+    else if(id==="oval"){ ctx.ellipse(cx,cy,r*0.95,r*0.68,0,0,Math.PI*2); }
+    else if(id==="square"){ ctx.rect(cx-r*0.78,cy-r*0.78,r*1.56,r*1.56); }
+    else if(id==="rectangle"){ ctx.rect(cx-r*0.95,cy-r*0.55,r*1.9,r*1.1); }
+    else if(id==="triangle"){ ctx.moveTo(cx,cy-r*0.85); ctx.lineTo(cx+r*0.88,cy+r*0.8); ctx.lineTo(cx-r*0.88,cy+r*0.8); ctx.closePath(); }
+    else if(id==="diamond"){ ctx.moveTo(cx,cy-r*0.95); ctx.lineTo(cx+r*0.82,cy); ctx.lineTo(cx,cy+r*0.95); ctx.lineTo(cx-r*0.82,cy); ctx.closePath(); }
+    else if(id==="star"){
+      for(var i=0;i<10;i++){
+        var ang=-Math.PI/2 + i*Math.PI/5, rad=(i%2===0)?r*0.95:r*0.45;
+        var x=cx+Math.cos(ang)*rad, y=cy+Math.sin(ang)*rad;
+        if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+      }
+      ctx.closePath();
+    }
+    else if(id==="heart"){
+      ctx.moveTo(cx,cy+r*0.85);
+      ctx.bezierCurveTo(cx-r*1.05,cy+r*0.25,cx-r*0.9,cy-r*0.55,cx-r*0.45,cy-r*0.8);
+      ctx.bezierCurveTo(cx-r*0.18,cy-r*0.95,cx,cy-r*0.7,cx,cy-r*0.5);
+      ctx.bezierCurveTo(cx,cy-r*0.7,cx+r*0.18,cy-r*0.95,cx+r*0.45,cy-r*0.8);
+      ctx.bezierCurveTo(cx+r*0.9,cy-r*0.55,cx+r*1.05,cy+r*0.25,cx,cy+r*0.85);
+      ctx.closePath();
+    }
+  }
+
+  function renderCanvases(){
+    var pages=getPages();
+    if(!pages.length) return Promise.resolve([]);
+    var ready = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+    return ready.then(function(){
+      var W=1240,H=1754, canvases=[];
+      var t=TYPES[state.type];
+
+      pages.forEach(function(rowsData,pi){
+        var canvas=document.createElement("canvas");
+        canvas.width=W; canvas.height=H;
+        canvases.push(canvas);
+        var ctx=canvas.getContext("2d");
+        var oy=0;
+        ctx.fillStyle="#ffffff"; ctx.fillRect(0,oy,W,H);
+        /* top stripe */
+        ctx.fillStyle="#0f766e"; ctx.fillRect(0,oy,W*0.55,20);
+        ctx.fillStyle="#f59e0b"; ctx.fillRect(W*0.55,oy,W*0.27,20);
+        ctx.fillStyle="#e4572e"; ctx.fillRect(W*0.82,oy,W*0.18,20);
+
+        ctx.textAlign="center"; ctx.textBaseline="middle";
+        ctx.fillStyle="#0b3d39";
+        ctx.font='800 76px "Baloo 2","Noto Sans Devanagari",sans-serif';
+        ctx.fillText(state.title||t.title, W/2, oy+118, W-160);
+        ctx.fillStyle="#5b6b7f";
+        ctx.font='600 35px "Public Sans","Noto Sans Devanagari",sans-serif';
+        ctx.fillText(t.subtitle, W/2, oy+182, W-160);
+
+        var y=oy+238;
+        if(state.showName || state.showDate){
+          ctx.textAlign="left"; ctx.fillStyle="#334155";
+          ctx.font='700 38px "Public Sans","Noto Sans Devanagari",sans-serif';
+          var x=88;
+          if(state.showName){
+            ctx.fillText("Name:",x,y);
+            if(state.childName.trim()){
+              ctx.fillStyle="#0f766e";
+              ctx.font='700 48px "Baloo 2","Noto Sans Devanagari",sans-serif';
+              ctx.fillText(state.childName.trim(),x+128,y-2,420);
+              ctx.fillStyle="#334155";
+              ctx.font='700 38px "Public Sans","Noto Sans Devanagari",sans-serif';
+            }
+            ctx.strokeStyle="#94a3b8"; ctx.lineWidth=3; ctx.setLineDash([2,8]); ctx.lineCap="round";
+            ctx.beginPath(); ctx.moveTo(x+118,y+26); ctx.lineTo(x+560,y+26); ctx.stroke(); ctx.setLineDash([]);
+            x+=600;
+          }
+          if(state.showDate){
+            ctx.fillText("Date:",x,y);
+            ctx.strokeStyle="#94a3b8"; ctx.lineWidth=3; ctx.setLineDash([2,8]); ctx.lineCap="round";
+            ctx.beginPath(); ctx.moveTo(x+112,y+26); ctx.lineTo(W-88,y+26); ctx.stroke(); ctx.setLineDash([]);
+          }
+          y+=64;
+        }
+
+        var top=y+16, bottom=oy+H-96, rowH=(bottom-top)/Math.max(1,rowsData.length);
+        rowsData.forEach(function(row,ri){
+          var ry=top+ri*rowH, cy=ry+rowH/2;
+          if(state.guides){
+            ctx.lineWidth=3;
+            ctx.strokeStyle="#9fc0dd"; ctx.setLineDash([]); ctx.lineWidth=4;
+            ctx.beginPath(); ctx.moveTo(88,ry+rowH*0.14); ctx.lineTo(W-88,ry+rowH*0.14); ctx.stroke();
+            ctx.strokeStyle="#f3c969"; ctx.setLineDash([10,9]);
+            ctx.beginPath(); ctx.moveTo(88,cy); ctx.lineTo(W-88,cy); ctx.stroke();
+            ctx.strokeStyle="#a8bdd2"; ctx.setLineDash([]); ctx.lineWidth=4;
+            ctx.beginPath(); ctx.moveTo(88,ry+rowH*0.86); ctx.lineTo(W-88,ry+rowH*0.86); ctx.stroke();
+          }
+          var copies=copiesFor(row), cells=copies+1;
+          var areaX=100, areaW=W-200, cellW=areaW/cells;
+          var fs=fontCqw(row)*12.4;
+          for(var ci=0;ci<cells;ci++){
+            var cx=areaX+cellW*(ci+0.5);
+            if(row.shape){
+              var r=Math.min(cellW,rowH)*0.4;
+              drawShapeCanvas(ctx,row.shape,cx,cy-(ci===0?14:0),r);
+              if(ci===0){
+                ctx.fillStyle="#f59e0b"; ctx.strokeStyle="#b45309"; ctx.lineWidth=4; ctx.setLineDash([]);
+                ctx.fill(); ctx.stroke();
+                var sh=shapeById(row.shape);
+                ctx.fillStyle="#64748b"; ctx.textAlign="center";
+                ctx.font='700 30px "Public Sans","Noto Sans Devanagari",sans-serif';
+                ctx.fillText(sh.label+" · "+sh.hindi,cx,ry+rowH*0.93);
+              } else if(state.style==="light"){
+                ctx.fillStyle="#dde3ec"; ctx.fill();
+              } else {
+                ctx.strokeStyle="#7d8aa0"; ctx.lineWidth=5; ctx.lineCap="round"; ctx.lineJoin="round";
+                ctx.setLineDash(state.style==="dotted"?[0.1,13]:[]);
+                ctx.stroke(); ctx.setLineDash([]);
+              }
+            } else {
+              ctx.textAlign="center"; ctx.textBaseline="middle";
+              ctx.font='700 '+fs+'px "Baloo 2","Noto Sans Devanagari",sans-serif';
+              if(ci===0){
+                var bw=cellW*0.94, bh=rowH*0.82;
+                ctx.fillStyle="#e6f4f1"; ctx.strokeStyle="#bfe3dc"; ctx.lineWidth=4; ctx.setLineDash([]);
+                if(ctx.roundRect){ ctx.beginPath(); ctx.roundRect(cx-bw/2,cy-bh/2,bw,bh,26); ctx.fill(); ctx.stroke(); }
+                else { ctx.fillRect(cx-bw/2,cy-bh/2,bw,bh); ctx.strokeRect(cx-bw/2,cy-bh/2,bw,bh); }
+                ctx.fillStyle="#12263f";
+                ctx.fillText(row.text,cx,cy+fs*0.03,cellW*0.92);
+              } else if(state.style==="light"){
+                ctx.fillStyle="#dde3ec";
+                ctx.fillText(row.text,cx,cy+fs*0.03,cellW*0.96);
+              } else {
+                ctx.strokeStyle="#66738a"; ctx.lineWidth=(graphemes(row.text).length>=3?5:3.6); ctx.lineCap="round"; ctx.lineJoin="round";
+                ctx.setLineDash(state.style==="dotted"?[0.1,9]:[]);
+                ctx.strokeText(row.text,cx,cy+fs*0.03,cellW*0.96);
+                ctx.setLineDash([]);
+              }
+            }
+          }
+        });
+
+        ctx.textAlign="left"; ctx.fillStyle="#94a3b8";
+        ctx.font='600 29px "Public Sans",sans-serif';
+        ctx.fillText("Hindi Worksheet Maker · Free printable",88,oy+H-48);
+        ctx.textAlign="right";
+        ctx.fillText(pages.length>1 ? "Page "+(pi+1)+" of "+pages.length : "Well done! ★", W-88, oy+H-48);
+      });
+
+      return canvases;
+    });
+  }
+
+  function fileBase(){
+    return (state.title||"worksheet").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"") || "worksheet";
+  }
+  function saveBlob(blob,name){
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement("a");
+    a.href=url; a.download=name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(url); },4000);
+  }
+  function setDownloadBusy(busy){
+    ["pdfBtn","pngBtn","pdfBtnMobile","pngBtnMobile"].forEach(function(id){
+      var b=$(id); if(b) b.disabled=busy;
+    });
+  }
+
+  function downloadPNG(){
+    setDownloadBusy(true);
+    renderCanvases().then(function(canvases){
+      setDownloadBusy(false);
+      if(!canvases.length) return;
+      var out=document.createElement("canvas");
+      out.width=canvases[0].width; out.height=canvases[0].height*canvases.length;
+      var ctx=out.getContext("2d");
+      canvases.forEach(function(c,i){ ctx.drawImage(c,0,i*c.height); });
+      out.toBlob(function(blob){ if(blob) saveBlob(blob,fileBase()+".png"); },"image/png");
+    });
+  }
+
+  /* Build a real A4 PDF (one worksheet page per PDF page) in the browser. */
+  function downloadPDF(){
+    setDownloadBusy(true);
+    renderCanvases().then(function(canvases){
+      setDownloadBusy(false);
+      if(!canvases.length) return;
+      var enc=new TextEncoder(), parts=[], offsets=[], pos=0;
+      function push(data){
+        var bytes=(typeof data==="string") ? enc.encode(data) : data;
+        parts.push(bytes); pos+=bytes.length;
+      }
+      function obj(num,body){
+        offsets[num]=pos;
+        push(num+" 0 obj\n"); push(body); push("\nendobj\n");
+      }
+      var n=canvases.length;
+      var pageObj=function(i){ return 3+i*3; };
+      push("%PDF-1.4\n");
+      obj(1,"<< /Type /Catalog /Pages 2 0 R >>");
+      var kids=canvases.map(function(_,i){ return pageObj(i)+" 0 R"; }).join(" ");
+      obj(2,"<< /Type /Pages /Kids ["+kids+"] /Count "+n+" >>");
+      canvases.forEach(function(canvas,i){
+        var jpeg=canvas.toDataURL("image/jpeg",0.92).split(",")[1];
+        var bin=atob(jpeg), img=new Uint8Array(bin.length);
+        for(var k=0;k<bin.length;k++) img[k]=bin.charCodeAt(k);
+        var content="q 595.28 0 0 841.89 0 0 cm /Im0 Do Q";
+        obj(pageObj(i),
+          "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] "+
+          "/Resources << /XObject << /Im0 "+(pageObj(i)+2)+" 0 R >> >> "+
+          "/Contents "+(pageObj(i)+1)+" 0 R >>");
+        obj(pageObj(i)+1,
+          "<< /Length "+content.length+" >>\nstream\n"+content+"\nendstream");
+        offsets[pageObj(i)+2]=pos;
+        push((pageObj(i)+2)+" 0 obj\n<< /Type /XObject /Subtype /Image /Width "+canvas.width+
+             " /Height "+canvas.height+" /ColorSpace /DeviceRGB /BitsPerComponent 8 "+
+             "/Filter /DCTDecode /Length "+img.length+" >>\nstream\n");
+        push(img);
+        push("\nendstream\nendobj\n");
+      });
+      var total=3+n*3, xref=pos;
+      push("xref\n0 "+total+"\n0000000000 65535 f \n");
+      for(var o=1;o<total;o++){
+        push(String(offsets[o]).padStart(10,"0")+" 00000 n \n");
+      }
+      push("trailer\n<< /Size "+total+" /Root 1 0 R >>\nstartxref\n"+xref+"\n%%EOF");
+      saveBlob(new Blob(parts,{type:"application/pdf"}), fileBase()+".pdf");
+    });
+  }
+
+  renderTypes();
+  renderPicker();
+  renderPreview();
+})();
+</script>
+</body>
+</html>
